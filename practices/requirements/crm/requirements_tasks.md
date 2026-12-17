@@ -1,6 +1,6 @@
 # Tài liệu Yêu cầu (Requirements) — Module Tasks
 
-> **Hệ thống:** Perfex CRM | Anh Tester Demo  
+> **Hệ thống:** Perfex CRM | Demo  
 > **URL:** https://crm.anhtester.com/admin/tasks  
 > **Phiên bản khảo sát:** 17-04-2026  
 > **Người tạo:** AI Antigravity (tự động sinh từ khảo sát UI)
@@ -175,8 +175,8 @@ Module **Tasks** là chức năng quản lý công việc (task management) tron
 | 8 | **Priority** | Dropdown (Select) | Không | Medium | Giá trị: Low, Medium, High, Urgent | Mức ưu tiên |
 | 9 | **Repeat every** | Dropdown (Select) | Không | Nothing selected | Giá trị: (trống), Week, 2 Weeks, 1 Month, 2 Months, 3 Months, 6 Months, 1 Year, Custom | Tần suất lặp lại task |
 | 10 | **Related To** | Dropdown (Select) | Không | Nothing selected | Giá trị: (trống), Project, Invoice, Customer, Estimate, Contract, Ticket, Expense, Lead, Proposal | Liên kết task đến đối tượng khác. Khi chọn sẽ hiện dropdown phụ để chọn đối tượng cụ thể |
-| 11 | **Assignees** | Dropdown Multi-select | Không | Người dùng đang đăng nhập | Danh sách staff: Project Manager, Admin Anh Tester, Admin Example | Người được gán task |
-| 12 | **Followers** | Dropdown Multi-select | Không | Nothing selected | Danh sách staff: Project Manager, Admin Anh Tester, Admin Example | Người theo dõi task |
+| 11 | **Assignees** | Dropdown Multi-select | Không | Người dùng đang đăng nhập | Danh sách staff: Project Manager, Admin, Admin Example | Người được gán task |
+| 12 | **Followers** | Dropdown Multi-select | Không | Nothing selected | Danh sách staff: Project Manager, Admin, Admin Example | Người theo dõi task |
 | 13 | **Tags** | Tag Input (Textbox) | Không | Trống | Nhập tự do, phân tách bằng Enter/phím cách | Gắn thẻ cho task |
 | 14 | **Task Description** | Textarea | Không | Trống (placeholder: "Add Description") | — | Mô tả chi tiết task |
 

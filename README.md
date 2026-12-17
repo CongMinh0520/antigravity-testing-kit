@@ -2,7 +2,7 @@
 
 👋 Chào mừng bạn đến với **Antigravity Testing Kit**!
 
-Đây là bộ Kit được xây dựng và phát triển bởi **Anh Tester**, dành riêng cho **Cộng đồng Tester Việt Nam**. Mục tiêu của repo này là cung cấp sẵn các thiết lập, quy tắc hành vi (Rules), kỹ năng (Skills), và quy trình (Workflows) chuẩn theo docs của Antigravity để hỗ trợ sử dụng AI Agent trên phần mềm **Antigravity**.
+Đây là bộ công cụ dành cho cộng đồng kiểm thử phần mềm, cung cấp các thiết lập, quy tắc hành vi (Rules), kỹ năng (Skills), và quy trình (Workflows) cho AI Agent trên phần mềm **Antigravity**.
 
 Bộ Kit này **không chỉ dành riêng cho Automation** — mà được thiết kế toàn diện cho cả **Manual Testing** lẫn **Automation Testing**, bao phủ toàn bộ vòng đời kiểm thử phần mềm từ phân tích yêu cầu, thiết kế test cases cho đến thực thi và báo cáo kết quả.
 
@@ -118,7 +118,7 @@ Dành cho tác vụ **đơn lẻ**, chỉ cần copy → thay `[...]` bằng d�
    Copy thư mục `.agent` vào thư mục gốc (root directory) của dự án Automation hoặc Manual Test mà bạn đang làm việc.
 
 3. **Bắt đầu trò chuyện với AI trên Antigravity:**
-   Khi mở dự án lên Antigravity, AI tự động nhận diện thư mục `.agent` và sẽ áp dụng ngay các Rule, Skill, Workflow của **Anh Tester** đã thiết lập sẵn.
+   Khi mở dự án lên Antigravity, AI tự động nhận diện thư mục `.agent` và áp dụng các Rule, Skill, Workflow có sẵn.
 
 4. **(Tùy chọn) Sử dụng Plan hoặc Prompt Template:**
    - Tác vụ phức tạp (1 module) → Mở `plans/manual/QUICK_START.md` hoặc `plans/automation/QUICK_START.md`
@@ -130,12 +130,7 @@ Dành cho tác vụ **đơn lẻ**, chỉ cần copy → thay `[...]` bằng d�
 ## 🤝 Hỗ Trợ & Đóng Góp
 
 - Nếu bạn gặp khó khăn trong quá trình sử dụng hoặc muốn đóng góp để bộ công cụ này hoàn thiện hơn, đừng ngần ngại tạo **Issue** hoặc **Pull Request**.
-- Tham gia cộng đồng **Anh Tester** để cùng trao đổi, học hỏi thêm nhiều kiến thức bổ ích về Automation Testing!
-  - 📘 **Fanpage Facebook:** [Anh Tester](https://www.facebook.com/anhtester)
-  - 👥 **Group Facebook Automation:** [Cộng đồng Automation Testing](https://www.facebook.com/groups/automationtest)
-  - 👥 **Group Facebook Manual:** [Cộng đồng Manual Testing](https://www.facebook.com/groups/manualtest)
-  - ✈️ **Telegram Automation:** [Cộng đồng Automation Testing](https://t.me/+kSUGJ3pVvxkyZWU1)
-  - ✈️ **Telegram Manual:** [Cộng đồng Manual Testing](https://t.me/+8eChRz7OVqliZWRl)
+- Đóng góp hoặc báo lỗi bằng cách tạo **Issue** hoặc **Pull Request**.
 
 ---
 
@@ -144,5 +139,3 @@ Dành cho tác vụ **đơn lẻ**, chỉ cần copy → thay `[...]` bằng d�
 Dự án này được phân phối dưới giấy phép nguồn mở **[MIT License](LICENSE)**.
 
 ---
-Anh Tester Automation Testing 🎯
-https://anhtester.com

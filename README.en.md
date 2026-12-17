@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) | **English**
 
-A practical toolkit for applying AI agents to software testing with Antigravity. Created by **Anh Tester** for QA professionals, it brings together agent rules, skills, workflows, plans, prompt templates, and integration scripts.
+A practical toolkit for applying AI agents to software testing with Antigravity. It brings together agent rules, skills, workflows, plans, prompt templates, and integration scripts for QA professionals.
 
 The kit supports both **manual and automation testing** across the testing lifecycle, from requirements analysis and test design to automation and reporting.
 
@@ -74,12 +74,7 @@ Issues and pull requests are welcome. Please describe the problem or proposed ch
 
 ## Community
 
-- [Anh Tester](https://www.facebook.com/anhtester)
-- [Automation Testing community](https://www.facebook.com/groups/automationtest)
-- [Manual Testing community](https://www.facebook.com/groups/manualtest)
-- [Automation Testing Telegram](https://t.me/+kSUGJ3pVvxkyZWU1)
-- [Manual Testing Telegram](https://t.me/+8eChRz7OVqliZWRl)
-- Website: [anhtester.com](https://anhtester.com)
+- Report issues or contribute through GitHub Issues and pull requests.
 
 ## License
 

@@ -2,7 +2,7 @@
 
 | Thông tin | Chi tiết |
 |-----------|----------|
-| **Dự án** | CRM (Perfex CRM - Anh Tester Demo) |
+| **Dự án** | CRM (Perfex CRM - Demo) |
 | **Module** | Login |
 | **URL** | https://crm.anhtester.com/admin/authentication |
 | **Phương pháp** | AI-RBT (Risk-Based Testing) — FULL 6 bước |
@@ -53,7 +53,7 @@
 
 | TC ID | Module | Risk Level | Test Title | Pre-Condition | Test Steps | Expected Result | Priority | Test Data |
 |-------|--------|-----------|------------|---------------|------------|-----------------|----------|-----------|
-| CRM_LOGIN_TC_001 | M1: Login Form UI | 🟢 Low | Verify trang Login hiển thị đầy đủ các thành phần giao diện | Không | 1. Mở trình duyệt Chrome<br>2. Truy cập URL: `https://crm.anhtester.com/admin/authentication`<br>3. Quan sát toàn bộ trang Login | 1. Trình duyệt mở thành công<br>2. Trang Login tải hoàn chỉnh<br>3. Hiển thị đầy đủ:<br>- Logo "Anh Tester - Automation Testing"<br>- Tiêu đề "Login" (H1)<br>- Trường "Email Address" (textbox)<br>- Trường "Password" (textbox)<br>- Checkbox "Remember me" (không tick mặc định)<br>- Nút "Login" (xanh dương, full width)<br>- Link "Forgot Password?" (màu cam) | Medium | N/A |
+| CRM_LOGIN_TC_001 | M1: Login Form UI | 🟢 Low | Verify trang Login hiển thị đầy đủ các thành phần giao diện | Không | 1. Mở trình duyệt Chrome<br>2. Truy cập URL: `https://crm.anhtester.com/admin/authentication`<br>3. Quan sát toàn bộ trang Login | 1. Trình duyệt mở thành công<br>2. Trang Login tải hoàn chỉnh<br>3. Hiển thị đầy đủ:<br>- Logo "Automation Testing"<br>- Tiêu đề "Login" (H1)<br>- Trường "Email Address" (textbox)<br>- Trường "Password" (textbox)<br>- Checkbox "Remember me" (không tick mặc định)<br>- Nút "Login" (xanh dương, full width)<br>- Link "Forgot Password?" (màu cam) | Medium | N/A |
 | CRM_LOGIN_TC_002 | M1: Login Form UI | 🟢 Low | Verify trường Password hiển thị dạng masked | Không | 1. Truy cập trang Login<br>2. Click vào trường Password<br>3. Nhập: `TestPassword123`<br>4. Quan sát hiển thị ký tự trong trường Password | 1. Trang Login hiển thị<br>2. Trường Password được focus<br>3-4. Ký tự hiển thị dạng dấu chấm (●●●) hoặc dấu sao (***), KHÔNG hiển thị plaintext | Medium | Password: `TestPassword123` |
 | CRM_LOGIN_TC_003 | M1: Login Form UI | 🟢 Low | Verify CSRF token hidden field tồn tại trong form | Không | 1. Truy cập trang Login<br>2. Inspect HTML form bằng DevTools (F12)<br>3. Tìm hidden field có name="csrf_token_name" | 1. Trang Login hiển thị<br>2. DevTools mở thành công<br>3. Tồn tại `<input type="hidden" name="csrf_token_name">` với value không rỗng, value là chuỗi token duy nhất | Low | N/A |
 | CRM_LOGIN_TC_004 | M1: Login Form UI | 🟢 Low | Verify giao diện responsive trên viewport nhỏ | Không | 1. Truy cập trang Login trên Chrome<br>2. Mở DevTools → Toggle Device Toolbar<br>3. Chọn viewport: iPhone 14 (390×844)<br>4. Quan sát bố cục trang Login<br>5. Chuyển sang viewport: iPad (768×1024)<br>6. Quan sát bố cục | 1-2. DevTools mở thành công<br>3-4. Form Login hiển thị đầy đủ, không bị tràn, nút Login full width, các trường input đọc được<br>5-6. Form Login hiển thị đẹp, căn giữa, responsive | Low | Viewport 1: 390×844<br>Viewport 2: 768×1024 |

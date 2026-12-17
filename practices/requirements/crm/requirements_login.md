@@ -3,7 +3,7 @@
 | Thông tin | Chi tiết |
 |-----------|----------|
 | Module | Login |
-| Hệ thống | Perfex CRM - Anh Tester Demo |
+| Hệ thống | Perfex CRM - Demo |
 | URL | https://crm.anhtester.com/admin/authentication |
 | Ngày tạo | 2026-04-02 |
 
@@ -153,7 +153,7 @@ Tính năng phụ trợ:
 
 ```
 +--------------------------------------------------+
-|      [Logo: Anh Tester - Automation Testing]     |
+|      [Logo: Automation Testing]     |
 |                  Login (H1)                      |
 |  +--------------------------------------------+  |
 |  |  [Thông báo lỗi - nếu có]                 |  |

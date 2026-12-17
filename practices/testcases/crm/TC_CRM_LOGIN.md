@@ -1,5 +1,5 @@
 # MANUAL TEST CASES — MODULE LOGIN
-## Hệ thống: Perfex CRM — Anh Tester Demo
+## Hệ thống: Perfex CRM — Demo
 ## URL: https://crm.anhtester.com/admin/authentication
 ## Ngày sinh: 2026-04-09 | Phương pháp: AI-RBT (Risk-Based Testing)
 
@@ -9,7 +9,7 @@
 
 | Mục | Chi tiết |
 |-----|----------|
-| Dự án | Perfex CRM — Anh Tester Demo |
+| Dự án | Perfex CRM — Demo |
 | Module | Login (Authentication) |
 | Tổng số TC | 27 |
 | Phương pháp | AI-RBT 6 bước (FULL RBT Mode) |

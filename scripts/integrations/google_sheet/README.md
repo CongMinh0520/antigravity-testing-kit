@@ -186,7 +186,7 @@ node scripts/integrations/google_sheet/sheet_auth.js --verify --sheet "Test Resu
 ```
 [LOG] Đang kiểm tra kết nối Google Sheets API...
 [LOG] ✅ Kết nối thành công!
-[LOG] 📊 Spreadsheet: "Antigravity Integration - Anh Tester"
+[LOG] 📊 Spreadsheet: "Antigravity Integration - Demo"
 [LOG] 🔗 URL: https://docs.google.com/spreadsheets/d/.../edit
 [LOG] 📋 Danh sách Sheets:
 [LOG]    1. "Login" (ID: 0, Rows: 1000, Cols: 26)
